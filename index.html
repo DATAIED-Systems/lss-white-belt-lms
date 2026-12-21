@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Kaizen Trail | Lean Six Sigma White Belt LMS</title>
+<meta name="description" content="Gamified Lean Six Sigma White Belt course with invites, role-based access and learning paths by work experience.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231F6F64'/%3E%3Cpath d='M9 22V9h12l-2.5 4 2.5 4H9' fill='%23E8A317'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/course.css">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button class="menu-btn" id="menuBtn" aria-controls="side" aria-expanded="false" hidden>Menu</button>
+  <div class="brand"><strong>The Kaizen Trail</strong><span>Lean Six Sigma White Belt</span></div>
+  <div class="hud" id="hud" aria-live="polite" hidden>
+    <div class="lvl"><span id="lvlName">Level 1: Explorer</span><div class="lvlbar"><i id="lvlBar"></i></div></div>
+    <span class="pill xp" id="xpPill">0 XP</span>
+    <span class="pill" id="streakPill" hidden></span>
+    <button class="pill" id="badgePill" title="Your badges">0 badges</button>
+  </div>
+  <div class="userbox" id="userBox"></div>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Navigation"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/course-data.js"></script>
+<script src="assets/js/platform.js"></script>
+<script src="assets/js/progress.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
